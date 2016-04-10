@@ -6,5 +6,5 @@ This class is available at [Udacity](https://www.udacity.com/course/developing-a
 [Syllabus](https://www.udacity.com/wiki/ud853#!#course-syllabus) on the course Materials page
 
 ## Course Progress record
-![](http://imgur.com/ge0sJP1)
+![](http://imgur.com/ge0sJP1.png)
 [Detailed record](https://imgur.com/a/JwhQd)
